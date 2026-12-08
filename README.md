@@ -1,4 +1,4 @@
-# Experiment 5: Implementation SQL for DDL, DML Commands 
+
 
 # Aim 
 To write and execute SQL commands to implement DDL (Data Definition Language) and 

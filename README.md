@@ -170,5 +170,9 @@ FROM PATIENT;
 <img width="707" height="568" alt="image" src="https://github.com/user-attachments/assets/c641c8a8-dc39-4f93-ae22-cd393b42f0c6" />
 
 
-Output : 
- 
+# Result:
+Thus, the SQL program to implement DDL and DML commands was successfully executed. 
+The database and tables were created and modified using DDL commands, while data was 
+successfully inserted, retrieved, updated, deleted, sorted, and analyzed using DML 
+commands.
+
